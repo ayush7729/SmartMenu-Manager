@@ -1,8 +1,5 @@
-# FoodFrenzy
-FoodFrenzy is a comprehensive system designed for managing customers, inventory, and orders. It offers secure authentication, role-based access control, and database integration using MySQL. Built with Spring Boot and Thymeleaf, the application provides a seamless experience for admin and staff members.
-
-![Screenshot 2024-10-02 123332](https://github.com/user-attachments/assets/1382d32f-3cbb-40c3-b6b5-9fc55cd5176f)
-
+# SmartMenu-Manager
+SmartMenu Manager is a comprehensive system designed for managing customers, inventory, and orders. It offers secure authentication, role-based access control, and seamless database integration using MySQL. Built with **Spring Boot** and **Thymeleaf**, the application provides a smooth experience for both admin and staff members.
 
 ## Features
 
@@ -31,26 +28,21 @@ Before running this project, ensure you have the following installed:
 - Eclipse or Spring Tool Suite (STS)
 
 ## Setup and Installation
-# 🎁 Donate
-
-<a href="https://buymeacoffee.com/1122anuragg">
-  <img src="https://user-images.githubusercontent.com/25067102/154570688-9e143f2b-fee3-4b05-a9d2-a7a3013b2b51.png" />
-<a/>
 1. Clone the repository:
     ```bash
-    git clone https://github.com/your-repository-url/FoodFrenzy.git
+    git clone https://github.com/ayush7729/SmartMenu-Manager.git
     ```
 
 2. Navigate to the project directory:
     ```bash
-    cd FoodFrenzy
+    cd SmartMenu-Manager
     ```
 
 3. Configure MySQL Database:
     - Create a new MySQL database.
     - Update `application.properties` with your MySQL credentials:
       ```properties
-      spring.datasource.url=jdbc:mysql://localhost:3306/foodfrenzy
+      spring.datasource.url=jdbc:mysql://localhost:3306/smartmenumanager
       spring.datasource.username=root
       spring.datasource.password=root
       spring.jpa.hibernate.ddl-auto=update
@@ -65,7 +57,7 @@ Before running this project, ensure you have the following installed:
     - Navigate to `http://localhost:8080` in your browser. 
 ## Website Screenshot
 
-Here is a preview of the FoodFrenzy interface:
+Here is a preview of the SmartMenu Manager interface:
 
 ![Screenshot 2025-05-19 143351](https://github.com/user-attachments/assets/3e34f54c-c986-42ac-96a4-ed7ad18035a6)
 ![Screenshot 2025-05-19 143427](https://github.com/user-attachments/assets/a4046d4e-8c3d-4629-8913-5543d709e80e)
@@ -96,7 +88,7 @@ Here is a preview of the FoodFrenzy interface:
 src/
 ├── main/
 │   ├── java/
-│   │   └── com.example.foodfrenzy/
+│   │   └── com.smartmenu.manager/
 │   │       ├── controller/      # Contains all controllers
 │   │       ├── model/           # Contains entity classes
 │   │       ├── repository/      # Repository interfaces for database interaction
